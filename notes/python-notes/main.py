@@ -19,6 +19,26 @@ print(x, type(x))
 ##### LOOPS #####
 for i in [1, 3, 7]: # the [] is an array. Also known as a list in python
     print(i, i * i)
+print([1, 3, 7]) # prints the list
+
+xs = range(10) # sets xs as an interator pointer. It points to 0 - 9 in heap. creates vector in the heap
+print(xs)
+for i in xs:
+    print(i)
+ys = list(xs) # runs iterator pointer and captures values, then puts them in a list
+print(ys)
+for i in range(3, 10):
+    print(i) # prints 3 up to 9
+for i in range(3, 10, 2): # the two sets the increment amount for each pass of for loop
+    print(i)
+
+## making HTML table string
+s = "<table border='1'>"
+for i in range(5):
+    s += "<tr><td>%s</td><td>%s</td></td>" % (i, i * i)
+
+s += "</table>"
+print(s)
 
 
 
